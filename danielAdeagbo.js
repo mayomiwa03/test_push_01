@@ -1,1 +1,4 @@
-console.log(`My name is Daniel_Ayomide_Adeagbo`);
+let firstName = "Daniel";
+let lastName = "Adeagbo";
+
+console.log(`${firstName} ${lastName}`);
